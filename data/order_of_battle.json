@@ -1,0 +1,32 @@
+{
+  "landmarks": [
+    { "name": "伏尔加河", "lat": 48.73, "lng": 44.56 },
+    { "name": "马马耶夫岗", "lat": 48.744, "lng": 44.54 }
+  ],
+  "units": [
+    {
+      "id": "SOV-13GD",
+      "name": "苏军第13近卫步兵师",
+      "side": "Soviet",
+      "commander": "A.I.罗季姆采夫",
+      "strength": 9800,
+      "keyframes": [
+        { "day": 1, "lat": 48.745, "lng": 44.555 },
+        { "day": 19, "lat": 48.752, "lng": 44.543 },
+        { "day": 30, "lat": 48.758, "lng": 44.538 }
+      ]
+    },
+    {
+      "id": "GER-71ID",
+      "name": "德军第71步兵师",
+      "side": "German",
+      "commander": "A.冯·哈特曼",
+      "strength": 8900,
+      "keyframes": [
+        { "day": 1, "lat": 48.739, "lng": 44.52 },
+        { "day": 19, "lat": 48.735, "lng": 44.514 },
+        { "day": 30, "lat": 48.728, "lng": 44.505 }
+      ]
+    }
+  ]
+}

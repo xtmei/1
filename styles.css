@@ -1,0 +1,12 @@
+:root { --bg:#0b0f17; --panel:#121826; --line:#2a3347; --text:#dce3f1; --soviet:#d94141; --german:#4f7ed8; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:Arial,sans-serif; background:var(--bg); color:var(--text); }
+#app { display:grid; grid-template-columns:320px 1fr; min-height:100vh; }
+.panel { padding:16px; background:var(--panel); border-right:1px solid var(--line); }
+#map { height:100vh; width:100%; }
+label { display:block; margin:10px 0; }
+select,input { width:100%; margin-top:6px; padding:8px; background:#171f30; border:1px solid var(--line); color:var(--text); border-radius:6px; }
+#unitCard { margin-top:14px; border:1px solid var(--line); border-radius:8px; padding:12px; min-height:120px; background:#0f1420; }
+.marker-soviet { color:var(--soviet); font-size:18px; }
+.marker-german { color:var(--german); font-size:18px; }
+@media (max-width:900px){ #app{grid-template-columns:1fr;} .panel{border-right:none;border-bottom:1px solid var(--line);} #map{height:65vh;} }
