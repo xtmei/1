@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>天气查询</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="weather-app">
+      <h1>天气查询</h1>
+      <p class="subtitle">输入城市名称，获取实时天气、体感和短时趋势</p>
+
+      <form id="weather-form" class="search-bar">
+        <input id="city-input" type="text" placeholder="例如：Beijing / 上海" required />
+        <button type="submit">查询</button>
+      </form>
+
+      <section id="status" class="status" aria-live="polite"></section>
+
+      <section id="weather-card" class="weather-card hidden">
+        <div class="headline">
+          <h2 id="city-name"></h2>
+          <span id="update-time" class="update-time"></span>
+        </div>
+
+        <div class="temp-row">
+          <span id="weather-emoji" class="emoji">☀️</span>
+          <span id="temperature" class="temperature"></span>
+          <span id="description" class="description"></span>
+        </div>
+
+        <div class="metrics-grid">
+          <article class="metric-item">
+            <p>体感温度</p>
+            <strong id="feels-like">-</strong>
+          </article>
+          <article class="metric-item">
+            <p>相对湿度</p>
+            <strong id="humidity">-</strong>
+          </article>
+          <article class="metric-item">
+            <p>风速</p>
+            <strong id="wind">-</strong>
+          </article>
+          <article class="metric-item">
+            <p>降水量</p>
+            <strong id="precipitation">-</strong>
+          </article>
+        </div>
+
+        <section class="hourly-wrap">
+          <h3>未来 6 小时趋势</h3>
+          <ul id="hourly-list" class="hourly-list"></ul>
+        </section>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
